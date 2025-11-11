@@ -7,8 +7,8 @@ import os
 driver = webdriver.Chrome()
 driver.maximize_window()
 
-# Open local HTML file automatically (same folder as script)
-current_dir = os.path.dirname(os.path.abspath(__file__))  # current folder
+# Open local HTML file automatically 
+current_dir = os.path.dirname(os.path.abspath(__file__)) 
 file_path = "file:///" + os.path.join(current_dir, "index.html").replace("\\", "/")
 driver.get(file_path)
 time.sleep(1)
