@@ -15,7 +15,7 @@ time.sleep(1)
 
 print("Opened local login page successfully.")
 
-# ---------- Positive Test Case ----------
+# --------- Positive Test Case ---------
 print("\n1️⃣ Positive Test Case: Valid credentials")
 driver.find_element(By.ID, "username").send_keys("admin")
 driver.find_element(By.ID, "password").send_keys("admin123")
@@ -28,7 +28,7 @@ if message == "Login successful!":
 else:
     print("❌ Test Failed: Expected login success message.")
 
-# ---------- Negative Test Case ----------
+# --------- Negative Test Case ---------
 print("\n2️⃣ Negative Test Case: Invalid credentials")
 driver.refresh()
 time.sleep(1)
@@ -43,7 +43,7 @@ if message == "Invalid credentials.":
 else:
     print("❌ Test Failed: Expected invalid credentials message.")
 
-# ---------- Edge Test Case ----------
+# --------- Edge Test Case ---------
 print("\n3️⃣ Edge Test Case: Empty fields")
 driver.refresh()
 time.sleep(1)
